@@ -4,5 +4,10 @@
 			"Artsiom91"
 		]
 	},
-	"ores-hide-nondamaging-filter": "Схаваць патэнцыйна карысныя праўкі"
+	"ores-damaging-title": "Праўка патрабуе праверкі",
+	"ores-damaging-legend": "У праўцы могуць быць праблемы і яе трэба праверыць ([https://www.mediawiki.org/wiki/Special:MyLanguage/ORES_review_tool падрабязней])",
+	"ores-hide-nondamaging-filter": "Схаваць патэнцыйна карысныя праўкі",
+	"ores-rcfilters-revertrisklanguageagnostic-title": "Рызыка скасавання",
+	"ores-rcfilters-revertrisklanguageagnostic-revertrisk-label": "Магчыма, патрабуюць скасавання",
+	"ores-rcfilters-revertrisklanguageagnostic-revertrisk-desc": "Выяўляе версіі, якія могуць быць скасаваны, але не ацэньвае намераў удзельніка."
 }
