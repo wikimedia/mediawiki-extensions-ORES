@@ -1,0 +1,14 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"apihelp-query+ores-summary": "Torna ła configurasion ORES e i dati del modeło par sta wiki.",
+	"apihelp-query+ores-example-simple": "Recùpera i dati ORES:",
+	"apihelp-query+revisions-paramvalue-prop-oresscores": "Punteji ORES par ła revizion.",
+	"apihelp-query+allrevisions-paramvalue-prop-oresscores": "Punteji ORES par ła revizion.",
+	"apihelp-query+recentchanges-paramvalue-prop-oresscores": "El zonta i punteji ORES par ła voze.",
+	"apihelp-query+watchlist-paramvalue-prop-oresscores": "El zonta i punteji ORES par el canbiamento.",
+	"apihelp-query+usercontribs-paramvalue-prop-oresscores": "El zonta i punteji ORES par el canbiamento."
+}
