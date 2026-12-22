@@ -1,0 +1,14 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-query+ores-summary": "ایں وکی کیتے ORES ترتیب اتے ماڈل ڈیٹا واپس کرو۔",
+	"apihelp-query+ores-example-simple": "ORES ڈیٹا گھنو:",
+	"apihelp-query+revisions-paramvalue-prop-oresscores": "نظرثانی کیتے ORES سکور۔",
+	"apihelp-query+allrevisions-paramvalue-prop-oresscores": "نظرثانی کیتے ORES سکور۔",
+	"apihelp-query+recentchanges-paramvalue-prop-oresscores": "اندراج کیتے ORES سکور شامل کریندے۔",
+	"apihelp-query+watchlist-paramvalue-prop-oresscores": "ترمیم کیتے ORES سکور شامل کریندے۔",
+	"apihelp-query+usercontribs-paramvalue-prop-oresscores": "ترمیم کیتے ORES سکور شامل کریندے۔"
+}
