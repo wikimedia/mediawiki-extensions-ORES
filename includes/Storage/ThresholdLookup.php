@@ -88,28 +88,30 @@ class ThresholdLookup {
 		} catch ( ModelNotFoundError ) {
 			return false;
 		}
-		$key = $this->cache->makeKey(
-			'ores_threshold_statistics',
-			$model,
-			$modelVersion,
-			$wgOresCacheVersion,
-			md5( json_encode( $this->thresholdParser->getFiltersConfig( $model ) ) )
-		);
-		return $this->cache->getWithSetCallback(
-			$key,
-			WANObjectCache::TTL_DAY,
-			function ( $oldValue, &$ttl, &$setOpts, $opts ) use ( $model ) {
-				try {
-					return $this->fetchThresholdsFromApi( $model );
-				} catch ( ServiceError ) {
-					$this->logger->error( 'Failed to fetch ORES stats.' );
+		$callback = function ( $oldValue, &$ttl ) use ( $model ) {
+			try {
+				return $this->fetchThresholdsFromApi( $model );
+			} catch ( ServiceError ) {
+				$this->logger->error( 'Failed to fetch ORES stats.' );
 
-					$ttl = WANObjectCache::TTL_MINUTE;
-					return [];
-				}
-			},
-			[ 'lockTSE' => 10, 'pcTTL' => WANObjectCache::TTL_PROC_LONG ]
-		);
+				$ttl = WANObjectCache::TTL_MINUTE;
+				return [];
+			}
+		};
+
+		return $this->cache->buildGetWithSetCallback()
+			->key(
+				'ores_threshold_statistics',
+				$model,
+				$modelVersion,
+				$wgOresCacheVersion,
+				md5( json_encode( $this->thresholdParser->getFiltersConfig( $model ) ) )
+			)
+			->keepForADay()
+			->allowStale( 10 )
+			->longProcessCache()
+			->callback( $callback )
+			->fetch();
 	}
 
 	/**
