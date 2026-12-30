@@ -3,10 +3,10 @@
 namespace ORES\Tests;
 
 use MediaWiki\Content\ContentHandler;
-use MediaWiki\Linker\LinkTarget;
 use MediaWiki\MediaWikiServices;
 use MediaWiki\Revision\RevisionRecord;
 use MediaWiki\Storage\PageUpdateStatus;
+use MediaWiki\Title\LinkTarget;
 use MediaWiki\Title\Title;
 use MediaWiki\User\User;
 use ORES\Services\ORESServices;

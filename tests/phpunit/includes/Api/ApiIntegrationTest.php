@@ -2,8 +2,8 @@
 
 namespace ORES\Tests\Api;
 
-use MediaWiki\Linker\LinkTarget;
 use MediaWiki\Tests\Api\ApiTestCase;
+use MediaWiki\Title\LinkTarget;
 use MediaWiki\Title\TitleValue;
 use MediaWiki\User\User;
 use MediaWiki\User\UserIdentity;
